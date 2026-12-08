@@ -1,5 +1,10 @@
 # История версий
 
+## [1.13.0](https://github.com/Injir82/ENG_BIM-PluginManager/releases/tag/v1.13.0)
+
+- Добавлены русский и английский в установщике, приложении Windows и окнах менеджера Autodesk.
+- Выбранный язык сохраняется для всех компонентов ENG_BIM.
+
 ## [1.12.1](https://github.com/Injir82/ENG_BIM-PluginManager/releases/tag/v1.12.1)
 
 - Исправлен HTTPS-запрос проверки обновлений на .NET Framework.
