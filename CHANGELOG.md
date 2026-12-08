@@ -1,5 +1,9 @@
 # История версий
 
+## [1.12.1](https://github.com/Injir82/ENG_BIM-PluginManager/releases/tag/v1.12.1)
+
+- Исправлен HTTPS-запрос проверки обновлений на .NET Framework.
+
 ## [1.12.0](https://github.com/Injir82/ENG_BIM-PluginManager/releases/tag/v1.12.0)
 
 - Установщик поставляет готовые DLL под .NET Framework 4.8, .NET 8 и .NET 10.
